@@ -1,6 +1,6 @@
-setwd("C:/Users/lgautam/Downloads/Reanalyze/ReLabelled/GSEA/NOTCH")
+setwd("/Directory")
 
-setwd("C:/Users/lgautam/Downloads/Reanalyze/ReLabelled/GSEA/NOTCH")
+setwd("/Directory")
 library(clusterProfiler)
 library(enrichplot)
 # we use ggplot2 to add x axis labels (ex: ridgeplot)
@@ -9,7 +9,7 @@ library(DOSE)
 library(pathview)
 
 #Set path for saving data
-results_path <- "C:/Users/lgautam/Downloads/Reanalyze/ReLabelled/GSEA/NOTCH/results/"
+results_path <- "/Directory/results/"
 
 # Convenience functions
 SaveFigure <- function(plots, name, type = "png", width, height, res){
@@ -271,14 +271,3 @@ hsa04151 <- pathview(gene.data=kegg_gene_list, pathway.id="hsa04151", species = 
 
 knitr::include_graphics("hsa04151.pathview.png")
 
-
-## https://learn.gencore.bio.nyu.edu/rna-seq-analysis/gene-set-enrichment-analysis/
-
-
-##
-##S4 data experiment
-
-#s4data <- kk2@result
-#View(kk2)
-#df <- as.data.frame(KEGG_New)
-#kk2@result <- df
